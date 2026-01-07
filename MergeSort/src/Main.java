@@ -1,0 +1,97 @@
+public class Main {
+    public static void main(String[] args){
+
+        // merge sort = recursively divide array into halves,
+        //              sort each half, then merge them back together.
+        //
+        //              Divide & Conquer algorithm
+        //              Stable sort (preserves order of equal elements)
+        //
+        // run-time complexity = O(n log(n)) in all cases
+        // space complexity    = O(n) due to auxiliary arrays
+        //
+        // Advantages:
+        // ----------
+        // Consistent performance regardless of input
+        // Good for large datasets
+        // Works well with linked lists
+        //
+        // Disadvantages:
+        // -------------
+        // Requires extra memory
+        // Slower than other sorts for small datasets
+
+
+        int[] array = {8, 2, 5, 3, 4, 7, 6, 1};
+
+        mergeSort(array);
+
+        for(int i = 0; i < array.length; i++){
+            System.out.print(array[i] + " ");
+        }
+
+    }
+
+    private static void mergeSort(int[] array) {
+
+        int lenght = array.length;
+        if (lenght <= 1) return; //base case
+
+        int middle = lenght / 2;
+        int[] leftArray = new int[middle];
+        int[] rightArray = new int[lenght - middle];
+
+        int i = 0; // leftArray
+        int j = 0; //rightArray
+
+        for(; i < lenght; i++){
+            if(i < middle) {
+                leftArray[i] = array[i];
+            }else{
+                rightArray[j] = array[i];
+                j++;
+            }
+        }
+
+        mergeSort(leftArray);
+        mergeSort(rightArray);
+        merge(leftArray, rightArray, array);
+
+    }
+
+    private static void merge(int[] leftArray, int[] rightArray, int[] array){
+
+        int leftSize = array.length / 2;
+        int rightSize = array.length - leftSize;
+        int i = 0, l = 0, r = 0; // indicies
+
+        // check conditions for merging
+
+        while (l < leftSize && r < rightSize){
+            if(leftArray[l] < rightArray[r]){
+                array[i] = leftArray[l];
+                i++;
+                l++;
+            }
+            else {
+                array[i] = rightArray[r];
+                i++;
+                r++;
+            }
+        }
+
+        while(l < leftSize){
+            array[i] = leftArray[l];
+            i++;
+            l++;
+        }
+        while (r < rightSize){
+            array[i] = rightArray[r];
+            i++;
+            r++;
+        }
+
+
+    }
+
+}

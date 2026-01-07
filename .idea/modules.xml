@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/AdjacencyList/AdjacencyList.iml" filepath="$PROJECT_DIR$/AdjacencyList/AdjacencyList.iml" />
+      <module fileurl="file://$PROJECT_DIR$/AdjacencyMatrix/AdjacencyMatrix.iml" filepath="$PROJECT_DIR$/AdjacencyMatrix/AdjacencyMatrix.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BynarySearch/BinarySearch.iml" filepath="$PROJECT_DIR$/BynarySearch/BinarySearch.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BinaryTree/BinaryTree.iml" filepath="$PROJECT_DIR$/BinaryTree/BinaryTree.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BreadthFirstSearch/BreadthFirstSearch.iml" filepath="$PROJECT_DIR$/BreadthFirstSearch/BreadthFirstSearch.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BubbleSort/BubbleSort.iml" filepath="$PROJECT_DIR$/BubbleSort/BubbleSort.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CalculateExecutionTime/CalculateExecutionTime.iml" filepath="$PROJECT_DIR$/CalculateExecutionTime/CalculateExecutionTime.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DATA STRUCTURES JAVA.iml" filepath="$PROJECT_DIR$/DATA STRUCTURES JAVA.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DepthFirstSearch/DepthFirstSearch.iml" filepath="$PROJECT_DIR$/DepthFirstSearch/DepthFirstSearch.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DynamicArrays/DynamicArrays.iml" filepath="$PROJECT_DIR$/DynamicArrays/DynamicArrays.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Graphs/Graphs.iml" filepath="$PROJECT_DIR$/Graphs/Graphs.iml" />
+      <module fileurl="file://$PROJECT_DIR$/HashTables/HashTables.iml" filepath="$PROJECT_DIR$/HashTables/HashTables.iml" />
+      <module fileurl="file://$PROJECT_DIR$/InsertionSort/InsertionSort.iml" filepath="$PROJECT_DIR$/InsertionSort/InsertionSort.iml" />
+      <module fileurl="file://$PROJECT_DIR$/InterpolationSearch/InterpolationSearch.iml" filepath="$PROJECT_DIR$/InterpolationSearch/InterpolationSearch.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LinearSearch/LinearSearch.iml" filepath="$PROJECT_DIR$/LinearSearch/LinearSearch.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LinkedList/LinkedList.iml" filepath="$PROJECT_DIR$/LinkedList/LinkedList.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LinkedListsVsArrayLists/LinkedListsVsArrayLists.iml" filepath="$PROJECT_DIR$/LinkedListsVsArrayLists/LinkedListsVsArrayLists.iml" />
+      <module fileurl="file://$PROJECT_DIR$/MergeSort/MergeSort.iml" filepath="$PROJECT_DIR$/MergeSort/MergeSort.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PriorityQueue/PriorityQueue.iml" filepath="$PROJECT_DIR$/PriorityQueue/PriorityQueue.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Queue/Queue.iml" filepath="$PROJECT_DIR$/Queue/Queue.iml" />
+      <module fileurl="file://$PROJECT_DIR$/QuickSort/QuickSort.iml" filepath="$PROJECT_DIR$/QuickSort/QuickSort.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Recursion/Recursion.iml" filepath="$PROJECT_DIR$/Recursion/Recursion.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SelectionSort/SelectionSort.iml" filepath="$PROJECT_DIR$/SelectionSort/SelectionSort.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Stack/Stack.iml" filepath="$PROJECT_DIR$/Stack/Stack.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TraverseTree/TraverseTree.iml" filepath="$PROJECT_DIR$/TraverseTree/TraverseTree.iml" />
+    </modules>
+  </component>
+</project>
